@@ -181,4 +181,7 @@ tensorboard_log/
 
 # data
 images/
+data/
+models/
+logs/
 images*
